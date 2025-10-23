@@ -1,7 +1,7 @@
 public class factorialcal {
     public static void main(String[] args) {
-        int num = 8;
-        int factorial = 1;
+        int num = 88;
+        int factorial = 6;
 
         for (int i = 1; i <= num; i++){
 			factorial *=i;
